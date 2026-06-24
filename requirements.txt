@@ -1,5 +1,5 @@
 # Runtime deps
-diagrams>=0.24.4
+diagrams>=0.25.1
 mcp[cli]>=1.11.0
 pydantic>=2.10.6
 bandit>=1.7.5
